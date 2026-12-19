@@ -1,0 +1,57 @@
+[1] H. Sun, Z. Qian, A. Zhu, M. Li, S. Zhang, S. Lu, L. Meng, D. Wang, X. Li, Adaptive scheduling of online inference pipelines at the edge: A post-hoc request-oriented approach, J. Syst. Archit. 169 (2025) 103597. https://doi.org/10.1016/j.sysarc.2025.103597
+
+[2] L. Zhu, M. Che, J. Chang, Z. Xu, T. Wei, Sample-adaptive multi-branch network for efficient inference under time constraints, J. Syst. Archit. 170 (2026) 103633. https://doi.org/10.1016/j.sysarc.2025.103633
+
+[3] Y. Lu, S. Jiang, T. Cao, Y. Shu, Turbo: Opportunistic Enhancement for Edge Video Analytics, Proc. 20th ACM Conf. Embedded Networked Sensor Systems, 2022, pp. 263–276. https://doi.org/10.1145/3560905.3568501
+
+[4] L. Landweber, An Iteration Formula for Fredholm Integral Equations of the First Kind, Am. J. Math. 73 (1951) 615–624. https://doi.org/10.2307/2372313
+
+[5] P.C. Hansen, Discrete Inverse Problems: Insight and Algorithms, SIAM, Philadelphia, 2010. https://doi.org/10.1137/1.9780898718836
+
+[6] S. Gazzola, M. Sabaté Landman, Krylov methods for inverse problems: Surveying classical, and introducing new, algorithmic approaches, GAMM-Mitt. 43 (2020) e202000017. https://doi.org/10.1002/gamm.202000017
+
+[7] H.K. Ibrahim Al-Mahdawi, H. Alkattan, M. Abotaleb, A. Kadi, E.-S.M. El-kenawy, Updating the Landweber Iteration Method for Solving Inverse Problems, Mathematics 10 (2022) 2798. https://doi.org/10.3390/math10152798
+
+[8] H.K. Al-Mahdawi, A.I. Sidikova, Iterated Lavrent’ev Regularization with the Finite-Dimensional Approximation for Inverse Problem, AIP Conf. Proc. 2398 (2022) 060080. https://doi.org/10.1063/5.0093361
+
+[9] H.K. Al-Mahdawi, Development the Regularization Computing Method for Solving Boundary Value Problem to Heat Equation in the Composite Materials, J. Phys. Conf. Ser. 1999 (2021) 012136. https://doi.org/10.1088/1742-6596/1999/1/012136
+
+[10] C.L. Liu, J.W. Layland, Scheduling Algorithms for Multiprogramming in a Hard-Real-Time Environment, J. ACM 20 (1973) 46–61. https://doi.org/10.1145/321738.321743
+
+[11] J.W.S. Liu, K.-J. Lin, W.-K. Shih, A.C.-S. Yu, J.-Y. Chung, W. Zhao, Algorithms for scheduling imprecise computations, Computer 24 (1991) 58–68. https://doi.org/10.1109/2.76287
+
+[12] H. Aydin, R. Melhem, D. Mossé, P. Mejía-Alvarez, Optimal reward-based scheduling for periodic real-time tasks, IEEE Trans. Comput. 50 (2001) 111–130. https://doi.org/10.1109/12.908988
+
+[13] Y.-W. Zhang, J.-L. Zhang, EDF-based Energy-Efficient Probabilistic Imprecise Mixed-Criticality Scheduling, J. Syst. Archit. 160 (2025) 103361. https://doi.org/10.1016/j.sysarc.2025.103361
+
+[14] D. Kuhse, H. Teper, C. Hakert, J.-J. Chen, Timely ML, Real-Time Syst. 61 (2025) 311–319. https://doi.org/10.1007/s11241-025-09449-5
+
+[15] D. Casini, P. Pazzaglia, M. Becker, Managing real-time constraints through monitoring and analysis-driven edge orchestration, J. Syst. Archit. 163 (2025) 103403. https://doi.org/10.1016/j.sysarc.2025.103403
+
+[16] V. Nigade, P. Bauszat, H. Bal, L. Wang, Inference serving with end-to-end latency SLOs over dynamic edge networks, Real-Time Syst. 60 (2024) 239–290. https://doi.org/10.1007/s11241-024-09418-4
+
+[17] S. Teerapittayanon, B. McDanel, H.T. Kung, BranchyNet: Fast inference via early exiting from deep neural networks, Proc. 23rd Int. Conf. Pattern Recognition, 2016, pp. 2464–2469. https://doi.org/10.1109/icpr.2016.7900006
+
+[18] X. Guo, F. Dong, D. Shen, Z. Huang, J. Zhang, Resource-Efficient DNN Inference With Early Exiting in Serverless Edge Computing, IEEE Trans. Mobile Comput. 24 (2025) 3650–3666. https://doi.org/10.1109/tmc.2024.3514993
+
+[19] J. Lee, J.M. Lee, H. Jeong, H. Kwon, Y. Kim, Y. Park, H. Kim, Peak-memory-aware partitioning and scheduling for multi-tenant DNN model inference, J. Syst. Archit. 173 (2026) 103696. https://doi.org/10.1016/j.sysarc.2026.103696
+
+[20] G. Landi, E. Loli Piccolomini, I. Tomba, A stopping criterion for iterative regularization methods, Appl. Numer. Math. 106 (2016) 53–68. https://doi.org/10.1016/j.apnum.2016.03.006
+
+[21] S. Gazzola, P.C. Hansen, J.G. Nagy, IR Tools: a MATLAB package of iterative regularization methods and large-scale test problems, Numer. Algorithms 81 (2019) 773–811. https://doi.org/10.1007/s11075-018-0570-7
+
+[22] [dataset] A. Krizhevsky, V. Nair, G. Hinton, CIFAR-10, University of Toronto, 2009. Accessed 19 December 2026. https://www.cs.toronto.edu/~kriz/cifar.html
+
+[23] D. Hendrycks, T. Dietterich, Benchmarking neural network robustness to common corruptions and perturbations, Int. Conf. Learning Representations, 2019. https://arxiv.org/abs/1903.12261
+
+[24] [dataset] D. Hendrycks, CIFAR-10-C and CIFAR-10-P, Zenodo, 2019. https://doi.org/10.5281/zenodo.2535967
+
+[25] B. Recht, R. Roelofs, L. Schmidt, V. Shankar, Do ImageNet classifiers generalize to ImageNet? Proc. Mach. Learn. Res. 97 (2019) 5389–5400. https://proceedings.mlr.press/v97/recht19a.html
+
+[26] A. Paszke, S. Gross, F. Massa, A. Lerer, J. Bradbury, G. Chanan, et al., PyTorch: An imperative style, high-performance deep learning library, Adv. Neural Inf. Process. Syst. 32 (2019). https://proceedings.neurips.cc/paper_files/paper/2019/hash/bdbca288fee7f92f2bfa9f7012727740-Abstract.html
+
+[27] S. Ioffe, C. Szegedy, Batch normalization: Accelerating deep network training by reducing internal covariate shift, Proc. Mach. Learn. Res. 37 (2015) 448–456. https://proceedings.mlr.press/v37/ioffe15.html
+
+[28] I. Loshchilov, F. Hutter, Decoupled weight decay regularization, Int. Conf. Learning Representations, 2019. https://openreview.net/forum?id=Bkg6RiCqY7
+
+[29] B. Efron, Bootstrap Methods: Another Look at the Jackknife, Ann. Stat. 7 (1979) 1–26. https://doi.org/10.1214/aos/1176344552

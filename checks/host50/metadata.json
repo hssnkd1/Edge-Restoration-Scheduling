@@ -1,0 +1,29 @@
+{
+  "os": "Linux",
+  "kernel": "6.18.64",
+  "machine": "x86_64",
+  "clock": "CLOCK_MONOTONIC",
+  "input_sha256": {
+    "meter_run": "e6a3446d2c721fdbffba9a347d4b27efd3ae90b2ec3cb6eec3bb5ff5af1fe88a",
+    "models/cnn.bin": "c3df24dce6dea16bc8e674885d4b3fde38e1ff8e45ba99435c0c55258470b629",
+    "models/policy.txt": "6cdb9e627169fe7e13c3ead7191fe23e4697001cf4bfe4aeaf22b8d1f72c5c58",
+    "results/arrivals.txt": "d6c22db57ad5cccf22846413a2b23bacb1951a08cb2cafccc5de4587c10bec17",
+    "data/gaussian.bin": "da652ac951ecfcfd4c409cab19c2d50352af6b03b381244538a21e11b98975ca"
+  },
+  "settings": {
+    "action": "run",
+    "output": "../../../board_checks/host50",
+    "device": "Virtual x86 host \u00b7 timing check only",
+    "dataset": "gaussian",
+    "load": 0.5,
+    "blocks": 40,
+    "rounds": 1,
+    "cpu": 5,
+    "power_input": null,
+    "rail": null,
+    "period_ms": 5,
+    "max_gap_ms": 100,
+    "notes": ""
+  },
+  "mode": "timing_only"
+}

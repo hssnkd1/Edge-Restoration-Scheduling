@@ -1,0 +1,9 @@
+Figure 1. Decision path for one worker. A continuation advances one block. A stop sends the current iterate to the classifier. The accuracy table is fitted before deployment.
+
+Figure 2. Change in calibration accuracy relative to the unprocessed image. The eight groups contain 1,875 observations each. Positive values favor restoration. The unit pp denotes percentage points.
+
+Figure 3. Classification accuracy and pooled image fidelity at the five checkpoints. The horizontal positions represent the available depths, spaced equally for comparison.
+
+Figure 4. Difference in G between adaptive stopping and each comparator. Bars show paired 95% bootstrap intervals. Positive differences favor the adaptive rule.
+
+Figure 5. The same burst workloads in replay and timed execution. Each segment joins the two observations for one policy. The horizontal scales differ between panels.

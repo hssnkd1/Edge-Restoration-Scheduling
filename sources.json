@@ -1,0 +1,37 @@
+{
+  "train.parquet": {
+    "url": "https://huggingface.co/datasets/uoft-cs/cifar10/resolve/main/plain_text/train-00000-of-00001.parquet",
+    "bytes": 119705255,
+    "sha256": "8428b53a88a11ac374111006708df51469e315a22ac6d66470afd9c78d2ae883"
+  },
+  "test.parquet": {
+    "url": "https://huggingface.co/datasets/uoft-cs/cifar10/resolve/main/plain_text/test-00000-of-00001.parquet",
+    "bytes": 23940850,
+    "sha256": "841389e6f2d64f28bf17310e430aebac20ec3ba611a3c5e231dc93c645ce84de"
+  },
+  "labels.npy": {
+    "url": "https://huggingface.co/datasets/YashP54/cifar10-c/resolve/main/labels.npy",
+    "bytes": 50128,
+    "sha256": "e6d972b1238665d8ef54aae5affe8e292dda1eb88a6840bf0f5988cdb649da7b"
+  },
+  "gaussian_blur.npy": {
+    "url": "https://huggingface.co/datasets/YashP54/cifar10-c/resolve/main/gaussian_blur.npy",
+    "bytes": 153600128,
+    "sha256": "704835158ce2e0e1e16b54186b13fd963c0e7338072f430f82bb5a638a055393"
+  },
+  "defocus_blur.npy": {
+    "url": "https://huggingface.co/datasets/YashP54/cifar10-c/resolve/main/defocus_blur.npy",
+    "bytes": 153600128,
+    "sha256": "6140f9954d10d5c606d598ca6e26d5d94a301894e94493035f03182f551b745e"
+  },
+  "cifar10.1_v6_data.npy": {
+    "url": "https://raw.githubusercontent.com/modestyachts/CIFAR-10.1/master/datasets/cifar10.1_v6_data.npy",
+    "bytes": 6144128,
+    "sha256": "2997188e5816f5bd545dc77771b6227828c28146049fcecf3fa10775474cacc6"
+  },
+  "cifar10.1_v6_labels.npy": {
+    "url": "https://raw.githubusercontent.com/modestyachts/CIFAR-10.1/master/datasets/cifar10.1_v6_labels.npy",
+    "bytes": 8128,
+    "sha256": "ae40beda001693674edc94d925ee8268cfe68905f8f9aff800c8dcdfcd6c9448"
+  }
+}

@@ -1,0 +1,3 @@
+dataset,arrivals,rho,policy,block,served,timely,correct,success,steps,busy_us,p95_us,control_us
+gaussian,burst,0.75,Adaptive,0,212,206,158,154,1370,59285.056,1380.7187987,329.25
+gaussian,burst,0.75,Adaptive,1,217,215,161,159,1462,60989.966,1310.74426231,334

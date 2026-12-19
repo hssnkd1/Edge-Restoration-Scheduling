@@ -1,0 +1,13 @@
+{
+  "max_clean_logit_gap": 1.9073486328125e-05,
+  "clean_label_disagreements": 0,
+  "clean_correct": 7942,
+  "arm_label_disagreements": 0,
+  "arm_predictions": 320,
+  "arm_max_residual_gap": 0.0,
+  "arm_scheduler_jobs": 500,
+  "wall_gaussian_checked": 120000,
+  "wall_defocus_checked": 120000,
+  "wall_noisy_checked": 120000,
+  "max_scipy_rms_or_mse_gap": 7.507450643789992e-09
+}
